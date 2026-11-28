@@ -1,0 +1,93 @@
+/* Étape 4 : arrière-plan de la page Accueil */
+body.accueil {
+  background-image: url("images/fond_it.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Étape 5 */
+body {
+  font-family: 'Manrope', sans-serif;
+  font-size: 1em;
+  background-color: #1f2039;
+}
+
+/* Étape 6 */
+h1 {
+  font-size: 3.5em;
+  color: #a5b4fc;
+  font-family: 'Montserrat', sans-serif;
+}
+h2 {
+  text-align: center;
+}
+p {
+  font-size: 1.1em;
+  color: white;
+  text-align: justify;
+}
+em {
+  color: #a5b4fc;
+  font-style: normal;
+}
+b {
+  color: white;
+}
+a {
+  color: blue;
+  text-decoration: none;
+  font-size: 1.3em;
+}
+
+/* Étape 7 */
+section {
+  width: 400px;
+}
+article {
+  padding: 10px;
+  color: white;
+  font-size: 1em;
+}
+aside {
+  position: absolute;
+  right: 0px;
+  top: 55px;
+  background-color: #FFDEAD;
+  width: 235px;
+  color: black;
+  font-size: 0.9em;
+  margin-right: 8px;
+}
+
+/* Étape 8 */
+header nav {
+  text-align: center;
+  font-weight: bold;
+  word-spacing: 40px;
+  padding: 3px;
+  background-color: #FFDEAD;
+}
+nav ul {
+  padding-bottom: 600px;
+}
+
+/* Étape 9 */
+a:hover {
+  text-decoration: underline;
+}
+
+/* Étape 10 */
+.cta {
+  background: linear-gradient(#8e86b5, #acaeed);
+  color: white;
+  border-radius: 50px;
+}
+.cta:hover {
+  background: linear-gradient(#696484, #8788ba);
+  text-decoration: none;
+}
+
+/* Étape 11 */
+.lien-icone:hover {
+  opacity: 0.5;
+}
